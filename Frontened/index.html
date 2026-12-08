@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- ================================================== -->
+    <!-- 1. DOCUMENT METADATA -->
+    <!-- ================================================== -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="TuCami — practical trip coordination for every journey."
+    >
+
+    <title>TuCami — Your Journey, Our Coordination.</title>
+
+
+    <!-- ================================================== -->
+    <!-- 2. GOOGLE FONTS -->
+    <!-- ================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- ================================================== -->
+    <!-- 3. CSS STYLESHEETS -->
+    <!-- ================================================== -->
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="fixes.css">
+
+</head>
+
+
+<body>
+
+    <!-- ================================================== -->
+    <!-- 4. ANNOUNCEMENT BAR -->
+    <!-- ================================================== -->
+
+    <div class="announcement">
+        <span>✦</span>
+        Trips should fit your life — not the other way around.
+        <a href="#planner">Start planning</a>
+    </div>
+
+
+    <!-- ================================================== -->
+    <!-- 5. HEADER AND NAVIGATION -->
+    <!-- ================================================== -->
+
+    <header class="site-header">
+
+        <!-- Brand Logo -->
+
+        <a class="brand" href="#home" aria-label="TuCami home">
+            <span class="brand-mark">T</span>
+            <span>Tu<span>Cami</span></span>
+        </a>
+
+
+        <!-- Mobile Navigation Toggle -->
+
+        <button
+            class="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+        >
+            <i></i>
+            <i></i>
+            <i></i>
+        </button>
+
+
+        <!-- Main Navigation Links -->
+
+        <nav class="main-nav" aria-label="Primary navigation">
+
+            <a class="active" href="#home">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#planner">Plan Your Trip</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+
+        <!-- Header Action Buttons -->
+
+        <div class="nav-actions">
+
+            <button class="text-button" id="account-button">
+                Login
+            </button>
+
+            <a class="button button-small" href="#planner">
+                Get Started <span>→</span>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================================================== -->
+    <!-- 6. MAIN WEBSITE CONTENT -->
+    <!-- ================================================== -->
+
+    <main>
+
+
+        <!-- ================================================== -->
+        <!-- 6.1 HERO SECTION -->
+        <!-- Main heading, introduction and travel images -->
+        <!-- ================================================== -->
+
+        <section class="hero" id="home">
+
+            <!-- Hero Text -->
+
+            <div class="hero-copy">
+
+                <div class="eyebrow">
+                    <span class="pulse-dot"></span>
+                    FOR EVERY KIND OF JOURNEY
+                </div>
+
+                <h1>
+                    Your journey,<br>
+                    <em>our coordination.</em>
+                </h1>
+
+                <p>
+                    Whether you're going nearby or across the country,
+                    TuCami helps you plan and coordinate your journey
+                    around your budget, time, and travel needs.
+                </p>
+
+
+                <!-- Hero Action Buttons -->
+
+                <div class="hero-actions">
+
+                    <a class="button" href="#planner">
+                        Plan my trip <span>→</span>
+                    </a>
+
+                    <a class="link-button" href="#explore">
+                        <span class="play">▶</span>
+                        Explore trips
+                    </a>
+
+                </div>
+
+
+                <!-- Hero Social Proof -->
+
+                <div class="hero-proof">
+
+                    <div class="mini-avatars">
+                        <span>🧑🏽</span>
+                        <span>👩🏻</span>
+                        <span>🧔🏾</span>
+                    </div>
+
+                    <p>
+                        For students, families, friends<br>
+                        and every kind of explorer.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Hero Images and Travel Illustration -->
+
+            <div
+                class="hero-visual"
+                aria-label="Travelers on an everyday journey"
+            >
+
+                <div class="hero-circle"></div>
+
+                <div class="hero-image image-main">
+                    <img
+                        src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85"
+                        alt="Friends looking at a mountain landscape"
+                    >
+                </div>
+
+                <div class="hero-image image-small">
+                    <img
+                        src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=600&q=80"
+                        alt="Two friends enjoying a city view"
+                    >
+                </div>
+
+
+                <!-- Featured Route Card -->
+
+                <div class="route-card">
+
+                    <div class="route-header">
+                        <span class="route-badge">✦</span>
+                        <span>YOUR NEXT ROUTE</span>
+                    </div>
+
+                    <strong>
+                        Greater Noida <b>→</b> Jaipur
+                    </strong>
+
+                    <small>
+                        <span>2 days</span>
+                        <span>•</span>
+                        <span>from ₹5,000</span>
+                    </small>
+
+                </div>
+
+
+                <!-- Decorative Stickers -->
+
+                <div class="sticker sticker-one">
+                    🚍
+                    <small>Local or far</small>
+                </div>
+
+                <div class="sticker sticker-two">✦</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================== -->
+        <!-- 6.2 JOURNEYS / ABOUT SECTION -->
+        <!-- Short-, medium- and long-distance journeys -->
+        <!-- ================================================== -->
+
+        <section class="journeys section" id="about">
+
+            <!-- Section Heading -->
+
+            <div class="section-heading split">
+
+                <div>
+
+                    <div class="eyebrow">
+                        ONE PLATFORM, EVERY DISTANCE
+                    </div>
+
+                    <h2>
+                        Wherever you're going,<br>
+                        <em>start here.</em>
+                    </h2>
+
+                </div>
+
+                <p>
+                    From a quick day out to a cross-country plan,
+                    TuCami keeps your journey easy to understand
+                    and simple to coordinate.
+                </p>
+
+            </div>
+
+
+            <!-- Journey Cards -->
+
+            <div class="journey-grid">
+
+
+                <!-- Short-Distance Journey -->
+
+                <article class="journey-card orange-card">
+
+                    <div class="card-icon">⌁</div>
+
+                    <span>01</span>
+
+                    <h3>Short distance</h3>
+
+                    <p>
+                        Nearby destinations, local getaways,
+                        day trips and quick escapes.
+                    </p>
+
+                    <a href="#planner">
+                        Plan a quick trip <b>→</b>
+                    </a>
+
+                    <div class="card-art short-art">
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                    </div>
+
+                </article>
+
+
+                <!-- Medium-Distance Journey -->
+
+                <article class="journey-card mint-card">
+
+                    <div class="card-icon">⌇</div>
+
+                    <span>02</span>
+
+                    <h3>Medium distance</h3>
+
+                    <p>
+                        Weekend trips, nearby cities
+                        and comfortable short vacations.
+                    </p>
+
+                    <a href="#planner">
+                        Plan a weekend <b>→</b>
+                    </a>
+
+                    <div class="card-art medium-art">
+                        <div class="sun"></div>
+                        <div class="hill one"></div>
+                        <div class="hill two"></div>
+                    </div>
+
+                </article>
+
+
+                <!-- Long-Distance Journey -->
+
+                <article class="journey-card violet-card">
+
+                    <div class="card-icon">⌁</div>
+
+                    <span>03</span>
+
+                    <h3>Long distance</h3>
+
+                    <p>
+                        Intercity and longer journeys planned
+                        around your budget and time.
+                    </p>
+
+                    <a href="#planner">
+                        Plan a longer trip <b>→</b>
+                    </a>
+
+                    <div class="card-art long-art">
+                        <div></div>
+                        <div></div>
+                        <div></div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================== -->
+        <!-- 6.3 TRIP PLANNER SECTION -->
+        <!-- Collects the user's travel requirements -->
+        <!-- ================================================== -->
+
+        <section class="planner-wrap" id="planner">
+
+            <!-- LEFT: INTRODUCTION + MAP -->
+<div class="planner-intro">
+
+    <div class="eyebrow light">PLAN IT YOUR WAY</div>
+
+    <h2>Tell us where<br>you want to go.</h2>
+
+    <p>A few details are all it takes to start exploring a trip that works for you.</p>
+
+    <div class="planner-list">
+        <span><b>✓</b> Options based on your budget</span>
+        <span><b>✓</b> Short trips to long journeys</span>
+    </div>
+
+    <!-- GOOGLE MAP -->
+    <div class="google-map-section">
+        <div class="map-heading">
+            <h3>Your journey map</h3>
+            <p>See the route between your selected locations.</p>
+        </div>
+
+        <div id="trip-map" role="region" aria-label="Google Maps trip planner map"></div>
+
+        <p id="map-message" aria-live="polite">Loading Google Maps...</p>
+
+        <div id="route-details" aria-live="polite">
+            <p>Enter your starting point and destination to see directions.</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- RIGHT: TRIP PLANNING FORM -->
+<form class="trip-form" id="trip-form">
+
+    <div class="purpose-selection">
+        <h3>What's the purpose of your journey?</h3>
+
+        <div class="purpose-options">
+            <label class="purpose-card">
+                <input type="radio" name="travel-purpose" value="exam" required>
+                <span class="purpose-icon">🎓</span>
+                <span class="purpose-title">Exam Travel</span>
+                <span class="purpose-description">Plan travel around your examination schedule.</span>
+            </label>
+
+            <label class="purpose-card">
+                <input type="radio" name="travel-purpose" value="travel_tourism" checked required>
+                <span class="purpose-icon">🧳</span>
+                <span class="purpose-title">Trip / Tour</span>
+                <span class="purpose-description">Explore destinations and plan your journey.</span>
+            </label>
+        </div>
+    </div>
+
+    <div class="journey-type-selection">
+        <h3>How would you like to travel?</h3>
+
+        <div class="journey-type-options">
+            <label class="journey-type-card">
+                <input type="radio" name="journey-type" value="one_way" checked required>
+                <span class="journey-type-icon">→</span>
+                <span class="journey-type-title">One-way journey</span>
+                <span class="journey-type-description">Travel to your destination without a planned return.</span>
+            </label>
+
+            <label class="journey-type-card">
+                <input type="radio" name="journey-type" value="return" required>
+                <span class="journey-type-icon">⇄</span>
+                <span class="journey-type-title">Return journey</span>
+                <span class="journey-type-description">Travel to your destination and return to your starting point.</span>
+            </label>
+        </div>
+    </div>
+
+    <!-- EXAM FIELDS -->
+    <div id="exam-fields" hidden>
+        <div class="form-title">
+            <div>
+                <small>PLAN AROUND YOUR EXAM</small>
+                <h3>Tell us about your examination</h3>
+            </div>
+            <span class="form-spark">✦</span>
+        </div>
+
+        <div class="form-grid">
+            <label for="exam-name">Examination name
+                <input type="text" id="exam-name" placeholder="e.g. GATE CSE 2027">
+            </label>
+
+            <label for="exam-date">Examination date
+                <input type="date" id="exam-date">
+            </label>
+
+            <label for="exam-start-time">Exam starts at
+                <input type="time" id="exam-start-time">
+            </label>
+
+            <label for="exam-end-time">Exam ends at
+                <input type="time" id="exam-end-time">
+            </label>
+
+            <label for="exam-from">Starting location
+                <input type="text" id="exam-from" placeholder="e.g. Greater Noida">
+            </label>
+
+            <label for="exam-centre">Examination centre
+                <input type="text" id="exam-centre" placeholder="Enter centre city">
+            </label>
+
+            <label for="exam-travelers">Number of travellers
+                <select id="exam-travelers">
+                    <option value="1">1 traveller</option>
+                    <option value="2">2 travellers</option>
+                    <option value="3">3 travellers</option>
+                    <option value="4">4 travellers</option>
+                    <option value="5">5 travellers</option>
+                </select>
+            </label>
+
+            <label for="exam-budget">Travel budget (₹)
+                <input type="number" id="exam-budget" min="1" value="3000">
+            </label>
+        </div>
+    </div>
+
+    <!-- TOUR FIELDS -->
+    <div id="tour-fields">
+
+        <div class="form-title">
+            <div>
+                <small>START BUILDING YOUR TRIP</small>
+                <h3>Let's find your options</h3>
+            </div>
+            <span class="form-spark">✦</span>
+        </div>
+
+        <div class="trip-planning-layout">
+            <div class="trip-details-panel">
+
+                <div class="location-row">
+                    <label for="from">
+                        <span class="field-label"><i class="pin start"></i>Starting from</span>
+                        <input id="from" type="text" value="Greater Noida" placeholder="Enter starting location" autocomplete="off" required>
+                    </label>
+
+                    <span class="route-line">→</span>
+
+                    <label for="to">
+                        <span class="field-label"><i class="pin end"></i>Destination</span>
+                        <input id="to" type="text" value="Jaipur" placeholder="Enter destination" autocomplete="off" required>
+                    </label>
+                </div>
+
+                <div class="form-grid">
+                    <label for="tour-date">
+                        <span class="field-label">Travel date</span>
+                        <input type="date" id="tour-date" required>
+                    </label>
+
+                    <label for="tour-travelers">
+                        <span class="field-label">Travellers</span>
+                        <select id="tour-travelers" required>
+                            <option value="1">1 traveller</option>
+                            <option value="2" selected>2 travellers</option>
+                            <option value="3">3 travellers</option>
+                            <option value="4">4 travellers</option>
+                            <option value="5">5 travellers</option>
+                        </select>
+                    </label>
+
+                    <label for="tour-duration">
+                        <span class="field-label">Trip duration</span>
+                        <select id="tour-duration" required>
+                            <option value="1">1 day</option>
+                            <option value="2" selected>2 days</option>
+                            <option value="3">3 days</option>
+                            <option value="4">4 days</option>
+                            <option value="5">5 days</option>
+                            <option value="7">1 week</option>
+                        </select>
+                    </label>
+                </div>
+
+                <label class="budget-field">
+                    <span class="field-label">Your trip budget <strong id="budget-value">₹5,000</strong></span>
+                    <input id="budget-slider" type="range" min="1000" max="20000" value="5000" step="500" aria-label="Budget">
+                    <span class="range-labels"><small>₹1,000</small><small>₹20,000</small></span>
+                </label>
+
+                <label for="tour-travel-style">
+                    <span class="field-label">Travel preference</span>
+                    <select id="tour-travel-style" required>
+                        <option value="balanced">Balanced — comfort &amp; budget</option>
+                        <option value="lowest_cost">Lowest cost</option>
+                        <option value="faster">Faster journey</option>
+                        <option value="flexible">Flexible itinerary</option>
+                    </select>
+                </label>
+
+            </div>
+        </div>
+    </div>
+
+    <button class="button form-button" type="submit">Find my options <span>→</span></button>
+    <p class="form-result" aria-live="polite"></p>
+
+</form>
+        </section>
+
+
+        <!-- ================================================== -->
+        <!-- 6.4 PLANNER RESULTS SECTION -->
+        <!-- JavaScript displays trip recommendations here -->
+        <!-- ================================================== -->
+
+        <section
+            class="planner-results"
+            id="planner-results"
+            aria-live="polite"
+            hidden
+        >
+
+            <!-- Results Heading -->
+
+            <div class="results-heading">
+
+                <div>
+
+                    <span class="result-kicker">
+                        YOUR TUCAMI PICKS
+                    </span>
+
+                    <h2>Options that fit your journey.</h2>
+
+                    <p id="result-summary"></p>
+
+                </div>
+
+                <button
+                    class="results-close"
+                    type="button"
+                    aria-label="Close trip options"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <!-- JavaScript Inserts Result Cards Here -->
+
+            <div class="result-cards" id="result-cards"></div>
+
+
+            <!-- Results Disclaimer -->
+
+            <div class="results-note">
+                <span>✦</span>
+                These are planning estimates to help you compare routes.
+                Final availability and prices can vary.
+            </div>
+
+        </section>
+
+
+        <!-- ================================================== -->
+        <!-- 6.5 EXPLORE TRIPS SECTION -->
+        <!-- Displays featured destinations -->
+        <!-- ================================================== -->
+
+        <section class="explore section" id="explore">
+
+
+            <!-- Explore Heading -->
+
+            <div class="section-heading row-heading">
+
+                <div>
+
+                    <div class="eyebrow">
+                        PICK A STARTING POINT
+                    </div>
+
+                    <h2>
+                        Trips for <em>every budget.</em>
+                    </h2>
+
+                </div>
+
+                <a class="outline-button" href="#planner">
+                    See all trips <span>→</span>
+                </a>
+
+            </div>
+
+
+            <!-- Featured Destination Cards -->
+
+            <div class="trip-grid">
+
+
+                <!-- Jaipur Card -->
+
+                <article class="trip-card" data-trip="Jaipur, Rajasthan">
+
+                    <div class="trip-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=85"
+                            alt="Jaipur city architecture"
+                        >
+
+                        <span class="trip-type">WEEKEND</span>
+
+                        <button
+                            class="save-button"
+                            aria-label="Save Jaipur trip"
+                        >
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="trip-info">
+
+                        <div class="trip-meta">
+                            <span>Greater Noida → Jaipur</span>
+                            <span>280 km</span>
+                        </div>
+
+                        <h3>Jaipur, Rajasthan</h3>
+
+                        <p>
+                            History, street food and colorful markets —
+                            an easy change of scene.
+                        </p>
+
+                        <div class="trip-bottom">
+
+                            <strong>
+                                Starting from <b>₹X</b>
+                            </strong>
+
+                            <a class="view-trip" href="#planner">
+                                View trip <span>→</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Mussoorie Card -->
+
+                <article
+                    class="trip-card"
+                    data-trip="Mussoorie, Uttarakhand"
+                >
+
+                    <div class="trip-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=85"
+                            alt="Road through green hills"
+                        >
+
+                        <span class="trip-type">QUICK ESCAPE</span>
+
+                        <button
+                            class="save-button"
+                            aria-label="Save Mussoorie trip"
+                        >
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="trip-info">
+
+                        <div class="trip-meta">
+                            <span>Delhi → Mussoorie</span>
+                            <span>290 km</span>
+                        </div>
+
+                        <h3>Mussoorie, Uttarakhand</h3>
+
+                        <p>
+                            Fresh air, hill walks and a reset
+                            without taking a long break.
+                        </p>
+
+                        <div class="trip-bottom">
+
+                            <strong>
+                                Starting from <b>₹X</b>
+                            </strong>
+
+                            <a class="view-trip" href="#planner">
+                                View trip <span>→</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Goa Card -->
+
+                <article class="trip-card" data-trip="Goa">
+
+                    <div class="trip-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=800&q=85"
+                            alt="Beach and palm tree in Goa"
+                        >
+
+                        <span class="trip-type">LONGER BREAK</span>
+
+                        <button
+                            class="save-button"
+                            aria-label="Save Goa trip"
+                        >
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="trip-info">
+
+                        <div class="trip-meta">
+                            <span>Panaji → South Goa</span>
+                            <span>35 km</span>
+                        </div>
+
+                        <h3>Goa at your pace</h3>
+
+                        <p>
+                            Beaches, local cafés and coastal roads —
+                            make it your kind of trip.
+                        </p>
+
+                        <div class="trip-bottom">
+
+                            <strong>
+                                Starting from <b>₹X</b>
+                            </strong>
+
+                            <a class="view-trip" href="#planner">
+                                View trip <span>→</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================== -->
+        <!-- 6.6 BENEFITS SECTION -->
+        <!-- Highlights the benefits of TuCami -->
+        <!-- ================================================== -->
+
+        <section class="benefits section">
+
+            <!-- Benefits Heading -->
+
+            <div class="benefit-title">
+
+                <div class="eyebrow">
+                    THE TUCAMI DIFFERENCE
+                </div>
+
+                <h2>Why <em>TuCami?</em></h2>
+
+                <p>
+                    Because planning a good trip shouldn't feel
+                    like a second job.
+                </p>
+
+                <div class="arrow-controls">
+                    <button>←</button>
+                    <button>→</button>
+                </div>
+
+            </div>
+
+
+            <!-- Individual Benefits -->
+
+            <div class="benefit-grid">
+
+                <article>
+                    <span class="benefit-icon">₹</span>
+                    <h3>Budget-friendly</h3>
+                    <p>Plan journeys around what you can afford.</p>
+                </article>
+
+                <article>
+                    <span class="benefit-icon">☷</span>
+                    <h3>Simple planning</h3>
+                    <p>Keep your travel planning in one place.</p>
+                </article>
+
+                <article>
+                    <span class="benefit-icon">⌁</span>
+                    <h3>Flexible journeys</h3>
+                    <p>TuCami adapts to your trip, near or far.</p>
+                </article>
+
+                <article>
+                    <span class="benefit-icon">◉</span>
+                    <h3>Clear & practical</h3>
+                    <p>Make decisions with clear cost information.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================== -->
+        <!-- 6.7 HOW IT WORKS SECTION -->
+        <!-- Explains the four-step journey planning process -->
+        <!-- ================================================== -->
+
+        <section class="how section" id="how-it-works">
+
+
+            <!-- How It Works Image -->
+
+            <div class="how-visual">
+
+                <img
+                    src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=900&q=85"
+                    alt="Friends planning their journey together"
+                >
+
+                <div class="how-note">
+                    <span>YOUR JOURNEY</span>
+                    <b>Starts with a plan</b>
+                    <i>↗</i>
+                </div>
+
+            </div>
+
+
+            <!-- How It Works Steps -->
+
+            <div class="how-copy">
+
+                <div class="eyebrow">HOW IT WORKS</div>
+
+                <h2>
+                    Plan. Coordinate.<br>
+                    <em>Travel.</em>
+                </h2>
+
+                <p>
+                    Less time jumping between tabs.
+                    More confidence that your trip makes sense.
+                </p>
+
+
+                <!-- Four Steps -->
+
+                <ol>
+
+                    <li>
+                        <b>01</b>
+
+                        <div>
+                            <h3>Tell us your journey</h3>
+                            <p>
+                                Enter your starting point, destination,
+                                dates, budget and preferences.
+                            </p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <b>02</b>
+
+                        <div>
+                            <h3>Explore your options</h3>
+                            <p>
+                                See suitable travel possibilities
+                                based on your requirements.
+                            </p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <b>03</b>
+
+                        <div>
+                            <h3>Coordinate your trip</h3>
+                            <p>
+                                Choose the options that fit your
+                                budget and schedule.
+                            </p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <b>04</b>
+
+                        <div>
+                            <h3>Start your journey</h3>
+                            <p>
+                                Finalize your plan and travel
+                                with confidence.
+                            </p>
+                        </div>
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================== -->
+        <!-- 6.8 BUDGET SECTION -->
+        <!-- Promotes budget-based travel planning -->
+        <!-- ================================================== -->
+
+        <section class="budget-section">
+
+
+            <!-- Budget Introduction -->
+
+            <div class="budget-copy">
+
+                <div class="eyebrow">
+                    SPEND SMARTER, GO FURTHER
+                </div>
+
+                <h2>
+                    Travel within<br>
+                    <em>your budget.</em>
+                </h2>
+
+                <p>
+                    Tell TuCami what you can spend.
+                    We'll help you explore journey options that
+                    make sense for the money you already have.
+                </p>
+
+                <a class="button" href="#planner">
+                    Set your budget <span>→</span>
+                </a>
+
+            </div>
+
+
+            <!-- Budget Illustration -->
+
+            <div class="budget-visual">
+
+                <div class="budget-tag tag-one">₹1,000</div>
+                <div class="budget-tag tag-two">₹2,500</div>
+
+                <div class="budget-tag selected">
+                    ₹5,000 <span>✓</span>
+                </div>
+
+                <div class="budget-tag tag-three">₹10,000</div>
+                <div class="budget-tag tag-four">₹20,000+</div>
+
+                <div class="budget-path"></div>
+                <div class="budget-person">🧍🏽‍♀️</div>
+                <div class="budget-plant">✳</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================== -->
+        <!-- 6.9 COMMUNITY SECTION -->
+        <!-- Shows the different types of travelers -->
+        <!-- ================================================== -->
+
+        <section class="community section">
+
+
+            <!-- Community Image -->
+
+            <div class="community-photo">
+
+                <img
+                    src="https://images.unsplash.com/photo-1539635278303-d4002c07eae3?auto=format&fit=crop&w=900&q=85"
+                    alt="Friends sharing a laugh outdoors"
+                >
+
+            </div>
+
+
+            <!-- Community Introduction -->
+
+            <div class="community-copy">
+
+                <div class="eyebrow">
+                    NO ONE TYPE OF TRAVELER
+                </div>
+
+                <h2>
+                    Made for <em>real travelers.</em>
+                </h2>
+
+                <p>
+                    TuCami is for the people making plans around
+                    class schedules, office leave, family time
+                    and real-life budgets.
+                </p>
+
+
+                <!-- Traveler Categories -->
+
+                <div class="people-pills">
+
+                    <span>🎒 Students</span>
+                    <span>🧑‍🤝‍🧑 Friends</span>
+                    <span>👨‍👩‍👧 Families</span>
+                    <span>🧍 Solo travelers</span>
+                    <span>💼 Working professionals</span>
+                    <span>💸 Budget travelers</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================== -->
+        <!-- 6.10 FINAL CALL TO ACTION -->
+        <!-- Encourages visitors to start planning a trip -->
+        <!-- ================================================== -->
+
+        <section class="final-cta">
+
+            <div class="cta-pattern">✦ ⌁ ✦</div>
+
+            <div class="eyebrow light">
+                THE ROAD IS WAITING
+            </div>
+
+            <h2>
+                Where are you<br>
+                <em>going next?</em>
+            </h2>
+
+            <p>
+                Near or far, short trip or long journey —
+                start planning with TuCami.
+            </p>
+
+            <a class="button button-cream" href="#planner">
+                Plan my journey <span>→</span>
+            </a>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ================================================== -->
+    <!-- 7. FOOTER -->
+    <!-- Footer navigation, contact information and email form -->
+    <!-- ================================================== -->
+
+    <footer id="contact">
+
+        <div class="footer-main">
+
+
+            <!-- Footer Brand -->
+
+            <div>
+
+                <a class="brand footer-brand" href="#home">
+                    <span class="brand-mark">T</span>
+                    <span>Tu<span>Cami</span></span>
+                </a>
+
+                <p>Your Journey, Our Coordination.</p>
+
+            </div>
+
+
+            <!-- Footer Navigation and Email Form -->
+
+            <div class="footer-links">
+
+
+                <!-- Explore Links -->
+
+                <div>
+
+                    <h4>Explore</h4>
+
+                    <a href="#explore">Trips</a>
+                    <a href="#planner">Plan your trip</a>
+                    <a href="#how-it-works">How it works</a>
+
+                </div>
+
+
+                <!-- TuCami Links -->
+
+                <div>
+
+                    <h4>TuCami</h4>
+
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#about">FAQs</a>
+
+                </div>
+
+
+                <!-- Newsletter Email Form -->
+
+                <div>
+
+                    <h4>Stay in the loop</h4>
+
+                    <p>Useful travel ideas, no noise.</p>
+
+                    <form class="email-form">
+
+                        <input
+                            type="email"
+                            placeholder="Your email address"
+                            aria-label="Email address"
+                            required
+                        >
+
+                        <button type="submit">→</button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom Bar -->
+
+        <div class="footer-bottom">
+
+            <span>© 2025 TuCami. Made for the journey.</span>
+
+            <div>
+                <a href="#privacy">Privacy policy</a>
+                <a href="#terms">Terms & conditions</a>
+            </div>
+
+            <span>India <b>⌄</b></span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================================================== -->
+    <!-- 8. ACCOUNT / LOGIN MODAL -->
+    <!-- Current demo form: name and email only -->
+    <!-- We will connect this to FastAPI registration/login later -->
+    <!-- ================================================== -->
+
+    <div class="modal-backdrop" id="account-modal" hidden>
+
+        <section
+            class="account-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="account-title"
+        >
+
+            <!-- Close Modal Button -->
+
+            <button
+                class="modal-close"
+                type="button"
+                aria-label="Close login"
+            >
+                ×
+            </button>
+
+
+            <!-- Modal Heading -->
+
+            <div class="modal-icon">✦</div>
+
+            <p class="result-kicker">
+                YOUR TUCAMI ACCOUNT
+            </p>
+
+            <h2 id="account-title">
+                Keep your plans close.
+            </h2>
+
+            <p>
+                Save the journeys you like and come back
+                to them anytime on this device.
+            </p>
+
+
+            <!-- Current Demo Account Form -->
+            <button
+              type="button"
+              id="logout-button"
+              class="button"
+              hidden
+            >
+            Logout
+            </button>
+            <form id="account-form">
+
+  <!-- Name: required when creating a new account -->
+  <label id="account-name-label">
+    Your name
+    <input
+      id="account-name"
+      type="text"
+      autocomplete="name"
+      placeholder="Enter your name"
+    >
+  </label>
+
+  <!-- Email: used for registration and login -->
+  <label>
+    Email address
+    <input
+      id="account-email"
+      type="email"
+      autocomplete="email"
+      required
+      placeholder="you@example.com"
+    >
+  </label>
+
+  <!-- Password: required for real authentication -->
+  <label>
+    Password
+    <input
+      id="account-password"
+      type="password"
+      autocomplete="current-password"
+      required
+      minlength="8"
+      placeholder="Enter your password"
+    >
+  </label>
+
+  <!-- Submit button text changes between login and registration -->
+  <button class="button" id="account-submit" type="submit">
+    Login <span>→</span>
+  </button>
+
+  <!-- Allows users to switch between login and registration -->
+  <p class="account-switch">
+    Don't have an account?
+    <button id="account-mode-toggle" type="button">
+      Register
+    </button>
+  </p>
+
+  <!-- Displays errors returned by FastAPI -->
+  <p id="account-error" role="alert" aria-live="polite"></p>
+
+</form>
+
+
+            <!-- Demo Notice -->
+
+            <small>
+                For this demo, your details stay only in this browser.
+            </small>
+
+        </section>
+
+    </div>
+
+
+    <!-- ================================================== -->
+    <!-- 9. TOAST NOTIFICATION -->
+    <!-- JavaScript uses this element for temporary messages -->
+    <!-- ================================================== -->
+
+    <div
+        class="app-toast"
+        id="app-toast"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+
+    <!-- ================================================== -->
+    <!-- 10. JAVASCRIPT -->
+    <!-- Loads the main frontend JavaScript file -->
+    <!-- ================================================== -->
+
+    <script src="script.js"></script>
+
+<script
+    async
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAd4tteE19ERajVwALTbAqBOb2w_lkgBcQ&loading=async&callback=initGoogleMap&libraries=marker&v=weekly">
+</script>
+
+
+</body>
+
+</html>

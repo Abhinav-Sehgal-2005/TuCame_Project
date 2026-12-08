@@ -1,0 +1,2 @@
+/* `hidden` must win over the modal's display:grid declaration. */
+.modal-backdrop[hidden] { display: none !important; }
